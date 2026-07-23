@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.example.riverpod_structure_demo",
+      "sha256_cert_fingerprints": [
+        "78:A8:C8:B6:37:8A:D1:D9:24:9A:28:6A:DD:16:78:DE:5D:48:18:C3:50:43:21:5F:D8:72:92:CE:61:60:7B:B9"
+      ]
+    }
+  }
+]
